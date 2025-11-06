@@ -1,0 +1,138 @@
+/* amf/src/WinUI.css - WinUI3/Fluent Design 风格 */
+
+:root {
+    --win-bg-color: rgba(243, 243, 243, 0.95); /* 浅色背景 */
+    --win-fg-color: #000000; /* 前景文字 */
+    --win-accent-color: #0078D4; /* WinUI 蓝色 */
+    --win-border-color: rgba(0, 0, 0, 0.1);
+    --win-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --win-radius: 8px;
+    --win-glass-blur: 15px;
+}
+
+/* 全局重置和字体 */
+body {
+    background-color: var(--win-bg-color);
+    color: var(--win-fg-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* 链接和标题 */
+h1, h2, h3, h4 {
+    color: var(--win-fg-color);
+    font-weight: 600; /* Semi-bold */
+    text-shadow: none; /* 移除旧的 text-shadow */
+}
+
+a {
+    color: var(--win-accent-color);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: var(--win-accent-color);
+    text-decoration: underline;
+}
+
+/* Fluent/Frosted Glass 效果增强 */
+.frosted-glass, .top-nav, .nav-tab {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(var(--win-glass-blur));
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: var(--win-shadow);
+    border-radius: var(--win-radius);
+    transition: all 0.3s ease;
+}
+
+/* 导航栏 */
+.top-nav {
+    background: rgba(255, 255, 255, 0.8);
+    border-bottom: 1px solid var(--win-border-color);
+    border-radius: 0; /* 导航栏顶部不需要圆角 */
+}
+
+.nav-tab {
+    background: transparent;
+    border: none;
+    padding: 8px 16px;
+    border-radius: var(--win-radius);
+    color: var(--win-fg-color);
+}
+
+.nav-tab:hover {
+    background: rgba(0, 0, 0, 0.05); /* 浅色悬停效果 */
+    transform: none;
+    box-shadow: none;
+}
+
+.nav-tab.active {
+    background: var(--win-accent-color);
+    color: white;
+    box-shadow: 0 2px 5px rgba(0, 120, 212, 0.4);
+    border-color: var(--win-accent-color);
+}
+
+/* 按钮样式 (Game Button) */
+.game-button {
+    background: var(--win-accent-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 0;
+    font-weight: 600;
+    transition: background-color 0.2s, transform 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.game-button:hover {
+    background: #005A9E; /* Darker accent on hover */
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* RankingList 样式调整 */
+.ue {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: var(--win-radius);
+    box-shadow: var(--win-shadow);
+    transition: all 0.3s ease;
+}
+
+.ue:hover {
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.rank-1, .rank-2, .rank-3 {
+    border: none; /* 移除旧的边框 */
+    box-shadow: var(--win-shadow);
+}
+
+.rank-1 {
+    border-left: 5px solid gold;
+}
+
+.rank-2 {
+    border-left: 5px solid silver;
+}
+
+.rank-3 {
+    border-left: 5px solid #cd7f32;
+}
+
+/* 音乐控制条的 Fluent 风格 */
+.music-controls {
+    background: rgba(0, 0, 0, 0.5); /* 保持深色背景以便对比 */
+    backdrop-filter: blur(var(--win-glass-blur));
+    border-radius: 20px;
+}
+
+/* 模态框 */
+.modal-content {
+    background: var(--win-bg-color);
+    backdrop-filter: blur(var(--win-glass-blur));
+    border-radius: var(--win-radius);
+    box-shadow: var(--win-shadow);
+}
